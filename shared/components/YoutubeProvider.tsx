@@ -7,7 +7,7 @@ import { getGetApiSseQueryKey } from "@/shared/generated/sse/sse"
 import {
   useGetApiTrackExistYoutube,
   getGetApiTrackExistYoutubeQueryKey,
-  usePostApiTrackDownload,
+  usePostApiTrackDownloadYoutube,
 } from "@/shared/generated/track/track"
 import { queryClient } from "@/shared/lib/queryClient"
 import { backendUrlStorage } from "../customFetcher"
@@ -15,7 +15,7 @@ import { backendUrlStorage } from "../customFetcher"
 export function YoutubeProvider({ url }: { url: string }) {
   const { data, isLoading, error, refetch } = useGetApiTrackExistYoutube({ url }, { query: { enabled: !!url } })
 
-  const { mutate: downloadTrack, isPending: isDownloading } = usePostApiTrackDownload({
+  const { mutate: downloadTrack, isPending: isDownloading } = usePostApiTrackDownloadYoutube({
     mutation: {
       onSuccess: async () => {
         await queryClient.invalidateQueries({ queryKey: getGetApiTrackExistYoutubeQueryKey({ url }) })

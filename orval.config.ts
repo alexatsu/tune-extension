@@ -1,8 +1,8 @@
 import { defineConfig } from "orval"
 import "dotenv/config"
 
-const baseUrl = process.env.VITE_BACKEND_SERVER
-const target = baseUrl + "/swagger/doc.json"
+const baseUrl = process.env.VITE_BACKEND_SERVER || "http://localhost:8080"
+const target = baseUrl + '/openapi.json'
 
 export default defineConfig({
   backend: {
