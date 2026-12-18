@@ -8,6 +8,7 @@
 
 export interface TrackEvent {
   createdAt: string;
+  cursorId: number;
   deviceSharedId: string;
   duration: number;
   eventType: string;
@@ -17,7 +18,8 @@ export interface TrackEvent {
   /** @nullable */
   extractorUrl: string | null;
   hash: string;
-  id: number;
+  /** @nullable */
+  idempotencyKey: string | null;
   title: string;
   trackSharedId: string;
 }

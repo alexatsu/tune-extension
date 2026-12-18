@@ -10,11 +10,13 @@ export interface PlaylistEvent {
   /** @nullable */
   coverHash: string | null;
   createdAt: string;
+  cursorId: number;
   /** @nullable */
   description: string | null;
   deviceSharedId: string;
   eventType: string;
-  id: number;
+  /** @nullable */
+  idempotencyKey: string | null;
   /** @nullable */
   isDefault: boolean | null;
   name: string;

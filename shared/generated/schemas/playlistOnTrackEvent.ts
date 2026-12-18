@@ -8,9 +8,11 @@
 
 export interface PlaylistOnTrackEvent {
   createdAt: string;
+  cursorId: number;
   deviceSharedId: string;
   eventType: string;
-  id: number;
+  /** @nullable */
+  idempotencyKey: string | null;
   playlistSharedId: string;
   trackSharedId: string;
 }
