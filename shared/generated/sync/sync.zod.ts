@@ -34,7 +34,7 @@ export const GetApiSyncEventsPullResponse = zod.object({
   "trackEventId": zod.number()
 }),
   "playlistEvents": zod.array(zod.object({
-  "cover": zod.string().nullable(),
+  "coverHash": zod.string().nullable(),
   "createdAt": zod.string(),
   "description": zod.string().nullable(),
   "deviceSharedId": zod.string(),
@@ -73,7 +73,7 @@ export const GetApiSyncEventsPullResponse = zod.object({
 export const PostApiSyncEventsPushBody = zod.object({
   "deviceSharedId": zod.string(),
   "playlistEvents": zod.array(zod.object({
-  "cover": zod.string().nullable(),
+  "coverHash": zod.string().nullable(),
   "createdAt": zod.string(),
   "description": zod.string().nullable(),
   "deviceSharedId": zod.string(),
@@ -128,7 +128,7 @@ export const GetApiSyncFullResponse = zod.object({
   "trackSharedId": zod.string()
 })).nullable(),
   "playlists": zod.array(zod.object({
-  "cover": zod.string().nullable(),
+  "coverHash": zod.string().nullable(),
   "createdAt": zod.string(),
   "description": zod.string().nullable(),
   "isDefault": zod.boolean().nullable(),

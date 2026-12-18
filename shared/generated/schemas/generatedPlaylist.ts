@@ -7,7 +7,7 @@
  */
 
 export interface GeneratedPlaylist {
-  cover?: string;
+  coverHash?: string;
   createdAt?: string;
   description?: string;
   isDefault?: boolean;

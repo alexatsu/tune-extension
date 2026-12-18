@@ -8,7 +8,7 @@
 
 export interface PlaylistEvent {
   /** @nullable */
-  cover: string | null;
+  coverHash: string | null;
   createdAt: string;
   /** @nullable */
   description: string | null;

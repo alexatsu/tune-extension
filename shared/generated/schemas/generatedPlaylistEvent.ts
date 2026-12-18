@@ -7,7 +7,7 @@
  */
 
 export interface GeneratedPlaylistEvent {
-  cover?: string;
+  coverHash?: string;
   createdAt?: string;
   description?: string;
   deviceSharedId?: string;
